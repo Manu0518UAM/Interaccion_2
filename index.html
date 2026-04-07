@@ -6,45 +6,56 @@
 <title>TareaFlow</title>
 <link rel="stylesheet" href="styles.css">
 </head>
-
 <body>
 
 <header>TareaFlow</header>
 
 <div class="container">
 
+  <div class="section-label">Nueva tarea</div>
+
   <div class="card">
 
-    <input id="tarea" type="text" placeholder="Nombre de la tarea" autocomplete="off">
-
-    <select id="materia">
-      <option value="">Selecciona materia</option>
-      <option>Lab Tematico IV</option>
-      <option>Interaccion Humano-Computadora</option>
-      <option>Corrientes Psicologicas</option>
-      <option>Integracion de Sistemas</option>
-      <option>Seminario de Comunicacion</option>
-    </select>
-
-    <select id="prioridad">
-      <option value="">Selecciona prioridad</option>
-      <option>Alta</option>
-      <option>Media</option>
-      <option>Baja</option>
-    </select>
-
-    <div class="input-fecha" onclick="abrirFecha()">
-      <span id="textoFecha" class="placeholder">Seleccionar fecha (opcional)</span>
-      <span class="icono">📅</span>
+    <div class="field">
+      <label class="field-label">Nombre de la tarea</label>
+      <input id="tarea" type="text" placeholder="Ej. Proyecto final de IHC" autocomplete="off">
     </div>
-    <input type="date" id="fecha" style="display:none">
 
-    <button onclick="agregarTarea()">Agregar tarea</button>
+    <div class="field">
+      <label class="field-label">Materia</label>
+      <select id="materia">
+        <option value="">Selecciona materia</option>
+        <option>Lab Tematico IV</option>
+        <option>Interaccion Humano-Computadora</option>
+        <option>Corrientes Psicologicas</option>
+        <option>Integracion de Sistemas</option>
+        <option>Seminario de Comunicacion</option>
+      </select>
+    </div>
+
+    <div class="field">
+      <label class="field-label">Prioridad</label>
+      <select id="prioridad">
+        <option value="">Selecciona prioridad</option>
+        <option>Alta</option>
+        <option>Media</option>
+        <option>Baja</option>
+      </select>
+    </div>
+
+    <div class="field">
+      <label class="field-label">Fecha de entrega</label>
+      <input type="date" id="fecha">
+    </div>
+
+    <button onclick="agregarTarea()">＋ Agregar tarea</button>
 
   </div>
 
-  <button onclick="window.location.href='tareas.html'">Ver tareas</button>
-  <button class="btn-secondary" onclick="window.location.href='ayuda.html'">Ayuda</button>
+  <div class="section-label">Navegación</div>
+
+  <button onclick="window.location.href='tareas.html'">📋 Ver mis tareas</button>
+  <button class="btn-secondary" onclick="window.location.href='ayuda.html'">❓ Ayuda</button>
 
 </div>
 

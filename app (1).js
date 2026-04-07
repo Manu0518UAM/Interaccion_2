@@ -121,26 +121,4 @@ function toggle(i) {
 document.addEventListener("DOMContentLoaded", () => {
   mostrar();
 
-  const fechaInput = document.getElementById("fecha");
-  const texto = document.getElementById("textoFecha");
-  const contenedor = document.querySelector(".input-fecha");
-  if (!fechaInput || !texto) return;
-
-  fechaInput.addEventListener("change", () => {
-    const valor = fechaInput.value;
-    if (valor) {
-      texto.innerText = formatearFecha(valor);
-      texto.classList.remove("placeholder");
-      contenedor?.classList.add("activo");
-    } else {
-      texto.innerText = "Seleccionar fecha (opcional)";
-      texto.classList.add("placeholder");
-      contenedor?.classList.remove("activo");
-    }
-  });
 });
-
-function abrirFecha() {
-  const f = document.getElementById("fecha");
-  if (f) f.showPicker?.() || f.click();
-}
